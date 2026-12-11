@@ -1,0 +1,26 @@
+*{box-sizing: border-box;
+  margin:0;
+  padding:0;}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+    background-color: rgb(54, 116, 170);
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#gameCanvas{
+    background-color: black;
+    border: 5px solid rgb(255, 255, 255);
+    display: block;
+    width: 950px;
+    height: 700px;
+}
