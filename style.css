@@ -7,11 +7,10 @@ body{
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    overflow: hidden;
     background-color: rgb(54, 116, 170);
 }
 
-.game-container {
+.gameContainer {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -21,6 +20,4 @@ body{
     background-color: black;
     border: 5px solid rgb(255, 255, 255);
     display: block;
-    width: 950px;
-    height: 700px;
 }
